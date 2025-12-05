@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Notes &amp; Tasks</string>
+    <string name="new_note">New Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="is_task">Is this a task?</string>
+    <string name="manage_reminders">Manage Reminders (%1$d)</string>
+    <string name="delete_reminder">Delete reminder</string>
+    <string name="multimedia">Multimedia</string>
+    <string name="add_multimedia">Add Multimedia</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="record_audio">Record Audio</string>
+    <string name="open_settings">Open Settings (Permissions Required)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="recording">Recording...</string>
+    <string name="press_to_start">Press to start</string>
+    <string name="stop_and_save">Stop and Save</string>
+    <string name="start">Start</string>
+    <string name="priority">Priority</string>
+    <string name="low">Low</string>
+    <string name="medium">Medium</string>
+    <string name="high">High</string>
+    <string name="search_notes">Search notes...</string>
+    <string name="no_notes">No notes available</string>
+    <string name="theme_switch">Switch Theme</string>
+    <string name="notes">Notes</string>
+    <string name="tasks">Tasks</string>
+    <string name="note_details">Note Details</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="due_date">Due Date: %1$s</string>
+    <string name="attachments">Attachments</string>
+</resources>

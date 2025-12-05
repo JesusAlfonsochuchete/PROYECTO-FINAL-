@@ -1,0 +1,365 @@
+﻿Initialized native services in: C:\Users\max_u\.gradle\native
+Initialized jansi services in: C:\Users\max_u\.gradle\native
+The client will now receive all logging from the daemon (pid: 3640). The daemon log file: C:\Users\max_u\.gradle\daemon\9.0-milestone-1\daemon-3640.out.log
+Starting 4th build in daemon [uptime: 6 mins 20.372 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 2 GiB]
+Using 4 worker leases.
+Now considering [C:\Users\max_u\Desktop\JAJA IA] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'C:\Users\max_u\Desktop\JAJA IA\settings.gradle.kts'.
+Projects loaded. Root project using build file 'C:\Users\max_u\Desktop\JAJA IA\build.gradle.kts'.
+Included projects: [root project 'NotesApp', project ':app']
+
+> Configure project :
+Evaluating root project 'NotesApp' using build file 'C:\Users\max_u\Desktop\JAJA IA\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '8.2.2', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '1.9.0', apply: false]
+Resolved plugin [id: 'com.google.devtools.ksp', version: '1.9.0-1.0.13', apply: false]
+
+> Configure project :app
+Evaluating project ':app' using build file 'C:\Users\max_u\Desktop\JAJA IA\app\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application']
+Resolved plugin [id: 'org.jetbrains.kotlin.android']
+Resolved plugin [id: 'com.google.devtools.ksp']
+Using default execution profile
+Using Kotlin Gradle Plugin gradle81 variant
+All projects evaluated.
+Task name matched 'assembleDebug'
+Selected primary task 'assembleDebug' from project :
+Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:kspDebugKotlin', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:mergeDebugShaders', task ':app:compileDebugShaders', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:desugarDebugFileDependencies', task ':app:dexBuilderDebug', task ':app:mergeDebugGlobalSynthetics', task ':app:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug']
+Tasks that were excluded: []
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.HelpTasksPlugin_Decorated expected enum ORG_GRADLE_API_PLUGINS_HELPTASKSPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.SoftwareReportingTasksPlugin_Decorated expected enum ORG_GRADLE_API_PLUGINS_SOFTWAREREPORTINGTASKSPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.buildinit.plugins.BuildInitPlugin_Decorated expected enum ORG_GRADLE_BUILDINIT_PLUGINS_BUILDINITPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.buildinit.plugins.WrapperPlugin_Decorated expected enum ORG_GRADLE_BUILDINIT_PLUGINS_WRAPPERPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.kotlin.dsl.provider.plugins.KotlinScriptRootPlugin_Decorated expected enum ORG_GRADLE_KOTLIN_DSL_PROVIDER_PLUGINS_KOTLINSCRIPTROOTPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.kotlin.dsl.provider.plugins.KotlinScriptBasePlugin_Decorated expected enum ORG_GRADLE_KOTLIN_DSL_PROVIDER_PLUGINS_KOTLINSCRIPTBASEPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.HelpTasksPlugin_Decorated expected enum ORG_GRADLE_API_PLUGINS_HELPTASKSPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.SoftwareReportingTasksPlugin_Decorated expected enum ORG_GRADLE_API_PLUGINS_SOFTWAREREPORTINGTASKSPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.buildinit.plugins.BuildInitPlugin_Decorated expected enum ORG_GRADLE_BUILDINIT_PLUGINS_BUILDINITPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.buildinit.plugins.WrapperPlugin_Decorated expected enum ORG_GRADLE_BUILDINIT_PLUGINS_WRAPPERPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.language.base.plugins.LifecycleBasePlugin_Decorated expected enum ORG_GRADLE_LANGUAGE_BASE_PLUGINS_LIFECYCLEBASEPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.BasePlugin_Decorated expected enum ORG_GRADLE_API_PLUGINS_BASEPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.JvmEcosystemPlugin_Decorated expected enum ORG_GRADLE_API_PLUGINS_JVMECOSYSTEMPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.ReportingBasePlugin_Decorated expected enum ORG_GRADLE_API_PLUGINS_REPORTINGBASEPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.JvmToolchainsPlugin_Decorated expected enum ORG_GRADLE_API_PLUGINS_JVMTOOLCHAINSPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type org.gradle.api.plugins.JavaBasePlugin_Decorated expected enum ORG_GRADLE_API_PLUGINS_JAVABASEPLUGIN_DECORATED
+Analytics other plugin to proto: Unknown plugin type com.google.devtools.ksp.gradle.KspGradleSubplugin expected enum COM_GOOGLE_DEVTOOLS_KSP_GRADLE_KSPGRADLESUBPLUGIN
+Analytics other plugin to proto: Unknown plugin type org.gradle.kotlin.dsl.provider.plugins.KotlinScriptBasePlugin_Decorated expected enum ORG_GRADLE_KOTLIN_DSL_PROVIDER_PLUGINS_KOTLINSCRIPTBASEPLUGIN_DECORATED
+Resolve mutations for :app:preBuild (Thread[#239,included builds,5,main]) started.
+:app:preBuild (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:preDebugBuild (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:mergeDebugNativeDebugMetadata (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:generateDebugResValues (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:generateDebugResValues (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:generateDebugResources (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Skipping task ':app:generateDebugResources' as it has no actions.
+Resolve mutations for :app:mergeDebugResources (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:mergeDebugResources (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:packageDebugResources (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:parseDebugLocalResources (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:processDebugMainManifest (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[#239,included builds,5,main]) started.
+:app:processDebugManifest (Thread[#239,included builds,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#239,included builds,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#239,included builds,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:processDebugResources (Thread[#239,included builds,5,main]) started.
+:app:processDebugResources (Thread[#239,included builds,5,main]) started.
+
+> Task :app:processDebugResources UP-TO-DATE
+Caching disabled for task ':app:processDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:processDebugResources' as it is up-to-date.
+Resolve mutations for :app:kspDebugKotlin (Thread[#239,included builds,5,main]) started.
+:app:kspDebugKotlin (Thread[#239,included builds,5,main]) started.
+
+> Task :app:kspDebugKotlin UP-TO-DATE
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+Caching disabled for task ':app:kspDebugKotlin' because:
+  Build cache is disabled
+Skipping task ':app:kspDebugKotlin' as it is up-to-date.
+Resolve mutations for :app:compileDebugKotlin (Thread[#240,Execution worker,5,main]) started.
+:app:compileDebugKotlin (Thread[#240,Execution worker,5,main]) started.
+Resolve mutations for :app:javaPreCompileDebug (Thread[#239,included builds,5,main]) started.
+:app:javaPreCompileDebug (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:javaPreCompileDebug UP-TO-DATE
+Caching disabled for task ':app:javaPreCompileDebug' because:
+  Build cache is disabled
+Skipping task ':app:javaPreCompileDebug' as it is up-to-date.
+Resolve mutations for :app:mergeDebugShaders (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:mergeDebugShaders (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeDebugShaders UP-TO-DATE
+Caching disabled for task ':app:mergeDebugShaders' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugShaders' as it is up-to-date.
+Resolve mutations for :app:compileDebugShaders (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:compileDebugShaders (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:compileDebugShaders NO-SOURCE
+Skipping task ':app:compileDebugShaders' as it has no source files and no previous output files.
+Resolve mutations for :app:generateDebugAssets (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:generateDebugAssets (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:generateDebugAssets UP-TO-DATE
+Skipping task ':app:generateDebugAssets' as it has no actions.
+Resolve mutations for :app:mergeDebugAssets (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:mergeDebugAssets (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeDebugAssets UP-TO-DATE
+Caching disabled for task ':app:mergeDebugAssets' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugAssets' as it is up-to-date.
+Resolve mutations for :app:compressDebugAssets (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:compressDebugAssets (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:compressDebugAssets UP-TO-DATE
+Caching disabled for task ':app:compressDebugAssets' because:
+  Build cache is disabled
+Skipping task ':app:compressDebugAssets' as it is up-to-date.
+Resolve mutations for :app:desugarDebugFileDependencies (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:desugarDebugFileDependencies (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+Caching disabled for task ':app:desugarDebugFileDependencies' because:
+  Build cache is disabled
+Skipping task ':app:desugarDebugFileDependencies' as it is up-to-date.
+Resolve mutations for :app:checkDebugDuplicateClasses (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:checkDebugDuplicateClasses (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+Caching disabled for task ':app:checkDebugDuplicateClasses' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugDuplicateClasses' as it is up-to-date.
+Resolve mutations for :app:mergeExtDexDebug (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:mergeExtDexDebug (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeExtDexDebug UP-TO-DATE
+Caching disabled for task ':app:mergeExtDexDebug' because:
+  Build cache is disabled
+Skipping task ':app:mergeExtDexDebug' as it is up-to-date.
+Resolve mutations for :app:mergeLibDexDebug (Thread[#241,Execution worker Thread 2,5,main]) started.
+:app:mergeLibDexDebug (Thread[#241,Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeLibDexDebug UP-TO-DATE
+Caching disabled for task ':app:mergeLibDexDebug' because:
+  Build cache is disabled
+Skipping task ':app:mergeLibDexDebug' as it is up-to-date.
+Resolve mutations for :app:mergeDebugJniLibFolders (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:mergeDebugJniLibFolders (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+Caching disabled for task ':app:mergeDebugJniLibFolders' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugJniLibFolders' as it is up-to-date.
+Resolve mutations for :app:mergeDebugNativeLibs (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:mergeDebugNativeLibs (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+Skipping task ':app:mergeDebugNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :app:stripDebugDebugSymbols (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:stripDebugDebugSymbols (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+Skipping task ':app:stripDebugDebugSymbols' as it has no source files and no previous output files.
+Resolve mutations for :app:validateSigningDebug (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:validateSigningDebug (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:validateSigningDebug UP-TO-DATE
+Caching disabled for task ':app:validateSigningDebug' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:validateSigningDebug' as it is up-to-date.
+Resolve mutations for :app:writeDebugAppMetadata (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:writeDebugAppMetadata (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+Caching disabled for task ':app:writeDebugAppMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:writeDebugAppMetadata' as it is up-to-date.
+Resolve mutations for :app:writeDebugSigningConfigVersions (Thread[#242,Execution worker Thread 3,5,main]) started.
+:app:writeDebugSigningConfigVersions (Thread[#242,Execution worker Thread 3,5,main]) started.
+
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+Caching disabled for task ':app:writeDebugSigningConfigVersions' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:writeDebugSigningConfigVersions' as it is up-to-date.
+
+> Task :app:compileDebugKotlin
+Caching disabled for task ':app:compileDebugKotlin' because:
+  Build cache is disabled
+Task ':app:compileDebugKotlin' is not up-to-date because:
+  Task has failed previously.
+The input changes require a full rebuild for incremental task ':app:compileDebugKotlin'.
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\generatedByKspDebugKotlin\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\generatedByKspDebugKotlin\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\generatedByKspDebugKotlin\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\main\kotlin', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\debug\java', not found
+file or directory 'C:\Users\max_u\Desktop\JAJA IA\app\src\generatedByKspDebugKotlin\kotlin', not found
+Kotlin source files: C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\data\AppDatabase.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\data\Converters.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\data\MultimediaEntity.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\data\NoteDao.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\data\NoteEntity.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\data\NoteRepository.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\data\ReminderEntity.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\MainActivity.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\model\NoteWithDetails.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\receiver\BootReceiver.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\receiver\NotificationReceiver.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\components\MultimediaItem.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\components\NoteCard.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\components\TopBar.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\screens\CreateEditScreen.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\screens\HomeScreen.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\screens\NoteDetailScreen.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\screens\ReminderDialog.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\theme\Color.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\theme\Shape.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\theme\Theme.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\ui\theme\Type.kt, C:\Users\max_u\Desktop\JAJA IA\app\src\main\java\com\example\notesapp\viewmodel\NoteViewModel.kt
+Java source files: C:\Users\max_u\Desktop\JAJA IA\app\build\generated\ksp\debug\java\com\example\notesapp\data\AppDatabase_Impl.java, C:\Users\max_u\Desktop\JAJA IA\app\build\generated\ksp\debug\java\com\example\notesapp\data\NoteDao_Impl.java
+Script source files: 
+Script file extensions: 
+Using Kotlin/JVM incremental compilation
+[KOTLIN] Kotlin compilation 'jdkHome' argument: null
+i: found daemon on port 17225 (277867 ms old), trying to connect
+i: connected to the daemon
+Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), areFileChangesKnown=false, modifiedFiles=null, deletedFiles=null, classpathChanges=NotAvailableForNonIncrementalRun, workingDir=C:\Users\max_u\Desktop\JAJA IA\app\build\kotlin\compileDebugKotlin\cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=C:\Users\max_u\Desktop\JAJA IA\app\build\kotlin\compileDebugKotlin\local-state\build-history.bin, useModuleDetection=true), usePreciseJavaTracking=true, outputFiles=[C:\Users\max_u\Desktop\JAJA IA\app\build\tmp\kotlin-classes\debug, C:\Users\max_u\Desktop\JAJA IA\app\build\kotlin\compileDebugKotlin\cacheable, C:\Users\max_u\Desktop\JAJA IA\app\build\kotlin\compileDebugKotlin\local-state])
+
+> Task :app:compileDebugKotlin FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/max_u/Desktop/JAJA%20IA/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.0-milestone-1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+26 actionable tasks: 1 executed, 25 up-to-date
+Watched directory hierarchies: [C:\Users\max_u\Desktop\JAJA IA]

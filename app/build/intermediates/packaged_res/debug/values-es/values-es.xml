@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_multimedia">Agregar Multimedia</string>
+    <string name="app_name">Notas y Tareas</string>
+    <string name="attachments">Adjuntos</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Eliminar</string>
+    <string name="delete_reminder">Eliminar recordatorio</string>
+    <string name="description">Descripción</string>
+    <string name="due_date">Fecha de Vencimiento: %1$s</string>
+    <string name="edit">Editar</string>
+    <string name="edit_note">Editar Nota</string>
+    <string name="high">Alta</string>
+    <string name="is_task">¿Es una tarea?</string>
+    <string name="low">Baja</string>
+    <string name="manage_reminders">Administrar Recordatorios (%1$d)</string>
+    <string name="medium">Media</string>
+    <string name="multimedia">Multimedia</string>
+    <string name="new_note">Nueva Nota</string>
+    <string name="no_notes">No hay notas disponibles</string>
+    <string name="note_details">Detalles de la Nota</string>
+    <string name="notes">Notas</string>
+    <string name="open_settings">Abrir Configuración (Permisos Requeridos)</string>
+    <string name="press_to_start">Presiona para iniciar</string>
+    <string name="priority">Prioridad</string>
+    <string name="record_audio">Grabar Audio</string>
+    <string name="recording">Grabando...</string>
+    <string name="save">Guardar</string>
+    <string name="search_notes">Buscar notas...</string>
+    <string name="start">Iniciar</string>
+    <string name="stop_and_save">Detener y Guardar</string>
+    <string name="take_photo">Tomar Foto</string>
+    <string name="tasks">Tareas</string>
+    <string name="theme_switch">Cambiar Tema</string>
+    <string name="title">Título</string>
+</resources>
